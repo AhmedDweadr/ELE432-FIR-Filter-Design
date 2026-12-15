@@ -4,12 +4,12 @@
 
 | الترتيب | الطالب | الجزء | الملف |
 |---|---|---|---|
-| 1 | Sara | **LPF** + نظرية الـ window method | [1_Sara_LPF_Theory.md](1_Sara_LPF_Theory.md) |
-| 2 | Veronica | **HPF** + الفرق بين الـ 6 windows | [2_Veronica_HPF_Windows.md](2_Veronica_HPF_Windows.md) |
-| 3 | Ahmed | **الكود والـ Simulink** للـ 3 فلاتر | [3_Ahmed_Code_Simulink.md](3_Ahmed_Code_Simulink.md) |
+| 1 | Ahmed | المقدمة + **الكود والـ Simulink** للـ 3 فلاتر | [1_Ahmed_Code_Simulink.md](1_Ahmed_Code_Simulink.md) |
+| 2 | Sara | **LPF** + نظرية الـ window method | [2_Sara_LPF_Theory.md](2_Sara_LPF_Theory.md) |
+| 3 | Veronica | **HPF** + الفرق بين الـ 6 windows | [3_Veronica_HPF_Windows.md](3_Veronica_HPF_Windows.md) |
 | 4 | Emad | **BPF** + مقارنة النتايج والخلاصة | [4_Emad_BPF_Results.md](4_Emad_BPF_Results.md) |
 
-الترتيب ده هو ترتيب الكلام في المناقشة: كل جزء بيبني على اللي قبله.
+الترتيب ده هو ترتيب الكلام في المناقشة.
 
 ## اللي لازم الأربعة يعرفوه
 

@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-# 2. الـ HPF والفرق بين الـ windows
+# 3. الـ HPF والفرق بين الـ windows
 
 **Veronica**
 
@@ -85,7 +85,7 @@ Bartlett استثناء: الـ spectrum بتاعها مش بيبقى سالب،
 
 ## تقولي إيه في المناقشة (حوالي دقيقتين)
 
-> قسنا لكل window حاجتين: عرض الـ main lobe، وارتفاع أعلى side lobe. الـ Rectangular عندها أضيق main lobe، 0.078π، بس أعلى side lobe فيها −13 dB. الـ Blackman العكس: side lobe −58 dB، بس الـ main lobe أعرض 3 مرات. Bartlett و Hann و Hamming عرضهم متقارب، حوالي 0.16π، بس Hamming أحسنهم في الـ side lobe، −42 dB. الـ Kaiser مميزة لأن فيها β نتحكم بيها، وعند β = 5 الـ main lobe أضيق من Hamming. يعني مفيش window أحسن في كل حاجة، ده trade-off. والـ HPF أكّد ده: العزل من 21 dB مع Rectangular لـ 75 dB مع Blackman. والـ order لازم يبقى زوجي في الـ HPF. وأحمد هيوريكم حسبناها إزاي في الكود.
+> قسنا لكل window حاجتين: عرض الـ main lobe، وارتفاع أعلى side lobe. الـ Rectangular عندها أضيق main lobe، 0.078π، بس أعلى side lobe فيها −13 dB. الـ Blackman العكس: side lobe −58 dB، بس الـ main lobe أعرض 3 مرات. Bartlett و Hann و Hamming عرضهم متقارب، حوالي 0.16π، بس Hamming أحسنهم في الـ side lobe، −42 dB. الـ Kaiser مميزة لأن فيها β نتحكم بيها، وعند β = 5 الـ main lobe أضيق من Hamming. يعني مفيش window أحسن في كل حاجة، ده trade-off. والـ HPF أكّد ده: العزل من 21 dB مع Rectangular لـ 75 dB مع Blackman. والـ order لازم يبقى زوجي في الـ HPF. وعماد هيشرح الـ BPF ومقارنة النتايج.
 
 ## أسئلة متوقعة
 
@@ -104,6 +104,6 @@ Bartlett استثناء: الـ spectrum بتاعها مش بيبقى سالب،
 **5. إيه أحسن window؟**
 حسب المطلوب. لو العزل أهم حاجة: Blackman. لو عايز توازن: Hamming أو Kaiser. لو عايز أضيق transition ومش فارق العزل: Rectangular.
 
-[رجوع للتقسيم](README.md) · [اللي بعده: الكود](3_Ahmed_Code_Simulink.md)
+[رجوع للتقسيم](README.md) · [اللي بعده: الـ BPF](4_Emad_BPF_Results.md)
 
 </div>

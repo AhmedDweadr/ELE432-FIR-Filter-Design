@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-# 1. الـ LPF والنظرية
+# 2. الـ LPF والنظرية
 
 **Sara**
 
@@ -125,6 +125,6 @@ MATLAB بيقسم التردد على Fs/2:
 **5. الـ gain كام عند الـ cutoff بالظبط؟**
 حوالي −6 dB، يعني نص الـ amplitude، وده طبيعي في الـ window method.
 
-[رجوع للتقسيم](README.md) · [اللي بعده: الـ HPF](2_Veronica_HPF_Windows.md)
+[رجوع للتقسيم](README.md) · [اللي بعده: الـ HPF](3_Veronica_HPF_Windows.md)
 
 </div>

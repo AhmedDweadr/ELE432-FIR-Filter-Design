@@ -1,10 +1,10 @@
 <div dir="rtl">
 
-# 3. الكود والـ Simulink (للـ 3 فلاتر)
+# 1. المقدمة والكود والـ Simulink (للـ 3 فلاتر)
 
 **Ahmed**
 
-**جزئك:** تشرح الكود بيعمل إيه، وإزاي حسبنا الأرقام، وموديل الـ Simulink وبلوك الـ Digital Filter Design.
+**جزئك:** تفتح المناقشة وتعرّف المشروع، وبعدها تشرح الكود بيعمل إيه، وإزاي حسبنا الأرقام، وموديل الـ Simulink وبلوك الـ Digital Filter Design.
 
 ## الملفات
 
@@ -89,7 +89,7 @@ h = fir1(S.N, Wn, S.type, w);   % order, normalized cutoff, type, window
 
 ## تقول إيه في المناقشة (حوالي دقيقتين)
 
-> الكود بيمشي على 3 فلاتر و 6 windows، يعني 18 تصميم. لكل واحد بنعمل الـ window، وندّيها لـ `fir1` مع الـ order والـ cutoff متقسم على نص Fs. بعدها بنرسم الـ response بـ `freqz`. عشان نقيس الـ window بناخد FFT بـ 65536 نقطة، وندوّر على أول null، وضعفه هو الـ main-lobe width، وأعلى قيمة بعده هي الـ peak side lobe. المعاملات بتتحفظ وتدخل موديل الـ Simulink، وهناك بندخّل white noise على كل فلتر ونرسم الـ PSD بتاع الخرج. وعملنا كمان نفس التصميمات ببلوك Digital Filter Design، والرسومات طلعت متطابقة. وعماد هيشرح الـ BPF ومقارنة النتايج.
+> مشروعنا تصميم FIR filters بالـ window method. عندنا LPF و HPF بـ cutoff 10.8 kHz و order 50، و BPF من 200 لـ 400 Hz بـ order 200. كل فلتر صممناه بـ 6 windows، يعني 18 تصميم، وقارنّا بينهم. هبدأ بإزاي نفّذناهم. لكل واحد بنعمل الـ window، وندّيها لـ `fir1` مع الـ order والـ cutoff متقسم على نص Fs. بعدها بنرسم الـ response بـ `freqz`. عشان نقيس الـ window بناخد FFT بـ 65536 نقطة، وندوّر على أول null، وضعفه هو الـ main-lobe width، وأعلى قيمة بعده هي الـ peak side lobe. المعاملات بتتحفظ وتدخل موديل الـ Simulink، وهناك بندخّل white noise على كل فلتر ونرسم الـ PSD بتاع الخرج. وعملنا كمان نفس التصميمات ببلوك Digital Filter Design، والرسومات طلعت متطابقة. وسارة هتشرح النظرية اللي ورا الكلام ده والـ LPF.
 
 ## أسئلة متوقعة
 
@@ -108,6 +108,6 @@ h = fir1(S.N, Wn, S.type, w);   % order, normalized cutoff, type, window
 **5. لو عايز تغيّر الـ cutoff تعمل إيه؟**
 أغيّر `Fc` في سطور 17–19 من `fir_project.m`، وأمسح `fir_filters.slx` عشان الموديل يتبني بالمعاملات الجديدة، وأشغّل `run_all`. بعدها لازم أظبط بلوكات Digital Filter Design بإيدي من جديد.
 
-[رجوع للتقسيم](README.md) · [اللي بعده: الـ BPF](4_Emad_BPF_Results.md)
+[رجوع للتقسيم](README.md) · [اللي بعده: النظرية والـ LPF](2_Sara_LPF_Theory.md)
 
 </div>
