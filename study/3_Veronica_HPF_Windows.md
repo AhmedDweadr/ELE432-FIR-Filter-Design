@@ -79,13 +79,9 @@ Bartlett استثناء: الـ spectrum بتاعها مش بيبقى سالب،
 
 صور بلوك Digital Filter Design للفلتر ده: [Rectangular](../screenshots/HPF_Rectangular.png) · [Bartlett](../screenshots/HPF_Bartlett.png) · [Hamming](../screenshots/HPF_Hamming.png) · [Hann](../screenshots/HPF_Hann.png) · [Blackman](../screenshots/HPF_Blackman.png) · [Kaiser](../screenshots/HPF_Kaiser.png)
 
-## ليه الـ HPF لازم order زوجي
-
-لو الـ order فردي مع h(n) متماثل (Type II)، الـ response بيبقى صفر إجباري عند Fs/2. الـ HPF محتاج يعدّي التردد ده، فمينفعش. الـ order عندنا 50، زوجي (Type I)، فمفيش مشكلة.
-
 ## تقولي إيه في المناقشة (حوالي دقيقتين)
 
-> قسنا لكل window حاجتين: عرض الـ main lobe، وارتفاع أعلى side lobe. الـ Rectangular عندها أضيق main lobe، 0.078π، بس أعلى side lobe فيها −13 dB. الـ Blackman العكس: side lobe −58 dB، بس الـ main lobe أعرض 3 مرات. Bartlett و Hann و Hamming عرضهم متقارب، حوالي 0.16π، بس Hamming أحسنهم في الـ side lobe، −42 dB. الـ Kaiser مميزة لأن فيها β نتحكم بيها، وعند β = 5 الـ main lobe أضيق من Hamming. يعني مفيش window أحسن في كل حاجة، ده trade-off. والـ HPF أكّد ده: العزل من 21 dB مع Rectangular لـ 75 dB مع Blackman. والـ order لازم يبقى زوجي في الـ HPF. وعماد هيشرح الـ BPF ومقارنة النتايج.
+> قسنا لكل window حاجتين: عرض الـ main lobe، وارتفاع أعلى side lobe. الـ Rectangular عندها أضيق main lobe، 0.078π، بس أعلى side lobe فيها −13 dB. الـ Blackman العكس: side lobe −58 dB، بس الـ main lobe أعرض 3 مرات. Bartlett و Hann و Hamming عرضهم متقارب، حوالي 0.16π، بس Hamming أحسنهم في الـ side lobe، −42 dB. الـ Kaiser مميزة لأن فيها β نتحكم بيها، وعند β = 5 الـ main lobe أضيق من Hamming. يعني مفيش window أحسن في كل حاجة، ده trade-off. والـ HPF أكّد ده: العزل من 21 dB مع Rectangular لـ 75 dB مع Blackman. وعماد هيشرح الـ BPF ومقارنة النتايج.
 
 ## أسئلة متوقعة
 

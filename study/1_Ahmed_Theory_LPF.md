@@ -1,10 +1,10 @@
 <div dir="rtl">
 
-# 2. الـ LPF والنظرية
+# 1. النظرية والـ LPF
 
-**Sara**
+**Ahmed**
 
-**جزئك:** الـ window method بتشتغل إزاي، وبعدها الـ **Low Pass Filter** بالـ 6 windows بتوعه وإجابة السؤالين عليه.
+**جزئك:** تفتح المناقشة، وتشرح النظرية (FIR، و linear phase، و window method، و Gibbs، وليه الـ order زوجي في الـ HPF)، وبعدها الـ **Low Pass Filter** بالـ 6 windows بتوعه وإجابة السؤالين عليه.
 
 ## يعني إيه FIR
 
@@ -66,7 +66,7 @@ h(n) = hd(n - M/2) * w(n),   n = 0 ... M
 
 لو قطعنا الـ sinc مرة واحدة (Rectangular window)، بيطلع ripple جنب الـ cutoff. زيادة الـ order بتضيّق الـ ripple وتقرّبه من الـ cutoff، بس أعلى قيمة فيه مش بتقل. الحل إننا نستخدم window بتنزل تدريجياً عند الأطراف.
 
-شوفيها في الـ Rectangular (الخط الأزرق الغامق) جنب 10.8 kHz:
+شوفها في الـ Rectangular (الخط الأزرق الغامق) جنب 10.8 kHz:
 
 ![LPF all windows](../figures/LPF_all.png)
 
@@ -78,6 +78,10 @@ MATLAB بيقسم التردد على Fs/2:
 - BPF: 200/600 = 0.333 و 400/600 = 0.667
 
 والـ cutoff هنا هو نقطة الـ **−6 dB** مش −3 dB.
+
+## ليه الـ HPF لازم order زوجي
+
+لو الـ order فردي مع h(n) متماثل (Type II)، الـ response بيبقى صفر إجباري عند Fs/2. الـ HPF محتاج يعدّي التردد ده، فمينفعش. الـ order عندنا 50، زوجي (Type I)، فمفيش مشكلة.
 
 ## الفلتر بتاعك: LPF
 
@@ -104,9 +108,9 @@ MATLAB بيقسم التردد على Fs/2:
 
 صور بلوك Digital Filter Design للفلتر ده: [Rectangular](../screenshots/LPF_Rectangular.png) · [Bartlett](../screenshots/LPF_Bartlett.png) · [Hamming](../screenshots/LPF_Hamming.png) · [Hann](../screenshots/LPF_Hann.png) · [Blackman](../screenshots/LPF_Blackman.png) · [Kaiser](../screenshots/LPF_Kaiser.png)
 
-## تقولي إيه في المناقشة (حوالي دقيقتين)
+## تقول إيه في المناقشة (حوالي دقيقتين)
 
-> إحنا صممنا 3 فلاتر FIR. اخترنا FIR لأنه stable دايماً وبيدينا linear phase. الفلتر المثالي الـ impulse response بتاعه sinc طوله لا نهائي، فمينفعش يتنفّذ. الـ window method بتزحلق الـ sinc نص الـ order، وبعدين تضربه في window طولها محدود. الضرب ده في الـ frequency بيبقى convolution، فعرض الـ main lobe بتاع الـ window بيحدد الـ transition band، والـ side lobes بتحدد الـ ripple والـ attenuation. لو قطعنا الـ sinc فجأة بتظهر ظاهرة Gibbs، وعشان كده جرّبنا 6 windows. في الـ LPF، الـ Rectangular نزلت أسرع بس العزل 20 dB بس، والـ Blackman وصلت 75 dB بس بـ transition أعرض. وبعدي فيرونيكا هتشرح الفرق بين الـ windows بالتفصيل على الـ HPF.
+> مشروعنا تصميم FIR filters بالـ window method. عندنا LPF و HPF بـ cutoff 10.8 kHz و order 50، و BPF من 200 لـ 400 Hz بـ order 200. كل فلتر صممناه بـ 6 windows، يعني 18 تصميم، وقارنّا بينهم. اخترنا FIR لأنه stable دايماً وبيدينا linear phase. الفلتر المثالي الـ impulse response بتاعه sinc طوله لا نهائي، فمينفعش يتنفّذ. الـ window method بتزحلق الـ sinc نص الـ order، وبعدين تضربه في window طولها محدود. الضرب ده في الـ frequency بيبقى convolution، فعرض الـ main lobe بتاع الـ window بيحدد الـ transition band، والـ side lobes بتحدد الـ ripple والـ attenuation. لو قطعنا الـ sinc فجأة بتظهر ظاهرة Gibbs، وعشان كده جرّبنا 6 windows. في الـ LPF، الـ Rectangular نزلت أسرع بس العزل 20 dB بس، والـ Blackman وصلت 75 dB بس بـ transition أعرض. والـ order عندنا زوجي، وده شرط في الـ HPF عشان الـ response ميبقاش صفر عند نص Fs. وسارة هتشرح نفّذنا ده إزاي في الكود والـ Simulink.
 
 ## أسئلة متوقعة
 
@@ -125,6 +129,6 @@ MATLAB بيقسم التردد على Fs/2:
 **5. الـ gain كام عند الـ cutoff بالظبط؟**
 حوالي −6 dB، يعني نص الـ amplitude، وده طبيعي في الـ window method.
 
-[رجوع للتقسيم](README.md) · [اللي بعده: الـ HPF](3_Veronica_HPF_Windows.md)
+[رجوع للتقسيم](README.md) · [اللي بعده: الكود](2_Sara_Code_Simulink.md)
 
 </div>
